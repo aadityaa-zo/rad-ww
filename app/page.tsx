@@ -38,7 +38,7 @@ export default function Home() {
       <div className="relative z-10 flex w-full flex-col items-center gap-6 pb-4 sm:pb-12 text-center">
         <div className="text-xs font-extrabold tracking-wide text-white/40 sm:text-sm tracking-tight ">
           <p className="">READ OUR NEWSLETTER</p>
-          <p className="">TO DON'T MISS OUT</p>
+          <p className="">TO STAY UPDATED</p>
         </div>
 
         <a

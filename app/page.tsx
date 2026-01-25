@@ -46,7 +46,7 @@ export default function Home() {
           rel="noopener noreferrer"
           className="group relative inline-flex items-center justify-center overflow-hidden rounded-full border border-purple-400/30 bg-purple-900/20 px-10 py-4 font-bold text-white backdrop-blur-md transition-all duration-300 hover:scale-105 hover:border-purple-400/60 hover:bg-purple-900/40 hover:shadow-[0_0_30px_rgba(147,51,234,0.3)] active:scale-95"
         >
-          <span className="relative z-10 drop-shadow-[0_0_10px_rgba(255,255,255,0.5)]">JOIN THE NEWSLETTER</span>
+          <span className="relative z-10 drop-shadow-[0_0_10px_rgba(255,255,255,0.5)]">READ THE NEWSLETTER</span>
           <div className="absolute inset-0 -translate-x-[100%] bg-gradient-to-r from-transparent via-purple-400/30 to-transparent transition-transform duration-1000 group-hover:translate-x-[100%]" />
           <div className="absolute inset-0 rounded-full ring-1 ring-inset ring-white/10" />
         </a>

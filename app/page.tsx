@@ -36,8 +36,8 @@ export default function Home() {
       {/* Bottom Section - CTA */}
       <div className="relative z-10 flex w-full flex-col items-center gap-6 pb-8 sm:pb-12 text-center">
         <div className="text-xs font-extrabold tracking-wide text-white/40 sm:text-sm tracking-tight ">
-          <p className="">SUBSCRIBE TO OUR NEWSLETTER</p>
-          <p className="">DON'T MISS OUT</p>
+          <p className="">READ OUR NEWSLETTER</p>
+          <p className="">TO DON'T MISS OUT</p>
         </div>
 
         <a

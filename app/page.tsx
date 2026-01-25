@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="relative flex min-h-screen flex-col items-center justify-between overflow-hidden p-4 text-white sm:p-8">
+    <div className="relative flex h-[100svh] flex-col items-center justify-between overflow-hidden p-4 text-white sm:p-8">
       {/* Background Image */}
       <div className="absolute inset-0 z-0 h-full w-full">
         <Image
@@ -15,26 +15,27 @@ export default function Home() {
         {/* Overlay for better text readability if needed */}
         <div className="absolute inset-0 bg-black/20" />
       </div>
+
       {/* Top Section */}
-      <div className="relative z-10 flex w-full justify-center pt-8 sm:pt-12">
+      <div className="relative z-10 flex w-full justify-center pt-4 sm:pt-12">
         <h1 className="text-sm font-extrabold tracking-widest text-white/60 sm:text-xl">
           LAUNCHING SOON
         </h1>
       </div>
 
       {/* Center Section - Logo */}
-      <div className="relative z-10 flex flex-1 w-full items-center justify-center px-4">
-        <div className="relative flex w-full max-w-[600px] items-center justify-center">
+      <div className="relative z-10 flex flex-1 w-full min-h-0 items-center justify-center px-4 py-4">
+        <div className="relative flex h-full w-full max-w-[600px] items-center justify-center">
           <img
             src="/logo.png"
             alt="Logo"
-            className="h-auto w-full object-contain drop-shadow-[0_0_25px_rgba(255,255,255,0.2)]"
+            className="max-h-full max-w-full w-auto h-auto object-contain drop-shadow-[0_0_25px_rgba(255,255,255,0.2)]"
           />
         </div>
       </div>
 
       {/* Bottom Section - CTA */}
-      <div className="relative z-10 flex w-full flex-col items-center gap-6 pb-8 sm:pb-12 text-center">
+      <div className="relative z-10 flex w-full flex-col items-center gap-6 pb-4 sm:pb-12 text-center">
         <div className="text-xs font-extrabold tracking-wide text-white/40 sm:text-sm tracking-tight ">
           <p className="">READ OUR NEWSLETTER</p>
           <p className="">TO DON'T MISS OUT</p>
